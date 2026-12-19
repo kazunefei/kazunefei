@@ -1,7 +1,7 @@
-i'm kazune, a swe @ Google
+currently a swe @ Google
 
 ## 📈 experience
-working on mcp/a2a/genomics research at google
+working on mcp/a2a at google
 \
 previously, i was a quant research intern at American Century Investments on a newly launched systematic fixed-income desk. before that, i worked at Eli Lilly as a software engineer intern on the automation engineering team and at Osaka University as an intern doing computational protein research. \
 \
