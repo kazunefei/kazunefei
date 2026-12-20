@@ -5,10 +5,10 @@ working on mcp/a2a at google
 \
 previously, i was a quant research intern at American Century Investments on a newly launched systematic fixed-income desk. before that, i worked at Eli Lilly as a software engineer intern on the automation engineering team and at Osaka University as an intern doing computational protein research. \
 \
-always looking to grow and learn, especially in tech, finance, biotech
+always looking to grow and learn, especially in tech, finance, biotech. feel free to reach out
 
 ## ✉️ contact
-- [email](mailto:kfei@ucsd.edu) 
+- [email](mailto:eugene.kfei@gmail.com) 
 - [linkedin](https://www.linkedin.com/in/kazune/)
 <!--
 **kazunefei/kazunefei** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
