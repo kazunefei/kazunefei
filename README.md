@@ -1,5 +1,3 @@
-currently a swe @ Google
-
 ## 📈 experience
 working on mcp/a2a at google
 \
